@@ -371,3 +371,24 @@
 .chat-bot-container[dir="rtl"] .chat-message.bot {
   align-items: flex-end;
 }
+
+/* ── Suggested questions, readability and focus ── */
+.chat-bot-container { overflow: hidden; }
+.chat-bot-close, .chat-send-btn, .chat-clear-btn { color: inherit; }
+.message-content { font-size: 13px; line-height: 1.6; overflow-wrap: anywhere; }
+.chat-bot-input textarea { font-size: 16px; }
+.chat-send-btn { background: linear-gradient(135deg, #2563eb, #be185d); color: #fff; min-width: 40px; }
+.chat-clear-btn { min-width: 40px; }
+.chat-suggestions { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.chat-suggestions button {
+  border: 1px solid rgba(96, 165, 250, 0.45); background: transparent; color: inherit; cursor: pointer;
+  border-radius: 18px; padding: 8px 14px; font: inherit; font-size: 12px; text-align: start;
+}
+.chat-suggestions button:hover { background: rgba(96, 165, 250, 0.15); }
+.light .chat-message.error .message-content { color: #991b1b; }
+.light .typing-indicator span { background: rgba(30, 58, 138, 0.6); }
+/* dir="rtl" already mirrors flex alignment */
+.chat-bot-container[dir="rtl"] .chat-message.user { align-items: flex-end; }
+.chat-bot-container[dir="rtl"] .chat-message.bot { align-items: flex-start; }
+
+.light .chat-bot-input { background: rgba(30, 58, 138, 0.05); border-top-color: rgba(30, 58, 138, 0.12); }
