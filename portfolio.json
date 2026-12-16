@@ -1,353 +1,287 @@
 {
-  "portfolio_data": {
-    "metadata": {
-      "nom": "Portfolio IA",
-      "date_creation": "2026",
-      "version": "1.0",
-      "format": "RAG_optimized"
+  "sections": [
+    {
+      "title": "Profile",
+      "content": "Gniné Diarra is a final-year AI engineering student at ESPRIT (Tunis, Tunisia), from Mali. She builds end-to-end intelligent systems: computer vision, NLP, LLM agents, time series and connected devices. She has completed four internships, including one in Dubai conducted in English. She is looking for an end-of-studies or research internship of up to 6 months in applied AI. Contact: manediarra100@gmail.com, linkedin.com/in/gnine-diarra, github.com/gninediarra.",
+      "keywords": [
+        "profile",
+        "profil",
+        "contact",
+        "email",
+        "stage",
+        "internship",
+        "disponible",
+        "available"
+      ],
+      "always": true
     },
-    "sections": [
-      {
-        "title": "Identity and Personal Profile",
-        "content": "I am a 21-year-old engineering student, born on May 1, 2005. Originally from Bamako, the capital of Mali, I am currently studying Artificial Intelligence at ESPRIT in Tunisia. My career path has been marked by a determination to stand out and contribute to the technological development of my home country. Although I am introverted by nature, I compensate for this with strong emotional intelligence, which facilitates my teamwork.",
-        "keywords": [
-          "age",
-          "birth",
-          "Bamako",
-          "Mali",
-          "identity",
-          "introverted",
-          "personality",
-          "student"
-        ]
-      },
-      {
-        "title": "Personal Characteristics",
-        "content": "I describe myself as a courageous, ambitious, and intelligent person. In a team, my greatest qualities are my calmness and understanding of others, coupled with good emotional intelligence. I recognize that my jealousy can sometimes be a flaw, but I turn it into motivation to surpass myself. My main keyword is 'ambitious'—if a recruiter had to remember only one thing about me, it would be that.",
-        "keywords": [
-          "courageous",
-          "ambitious",
-          "intelligent",
-          "calm",
-          "understanding",
-          "jealousy",
-          "qualities",
-          "flaws"
-        ]
-      },
-      {
-        "title": "Ambitions and Goals",
-        "content": "My ultimate professional dream is to become CEO of a major technology company known worldwide and indispensable. For 2026, my goal is to develop my company KORIA GROUP and create others around the world. I am inspired by Elon Musk and his disruptive vision. I aim for significant long-term compensation, with the goal of reaching millions, while having a concrete impact on Mali's development.",
-        "keywords": [
-          "CEO",
-          "company",
-          "dream",
-          "2026 goal",
-          "KORIA GROUP",
-          "Elon Musk",
-          "compensation",
-          "impact",
-          "Mali"
-        ]
-      },
-      {
-        "title": "Motivation and Origin of Passion",
-        "content": "My passion for computing comes from my childhood: fascinated by the codes that scroll in science fiction films, I wanted to do better and stand out. I particularly enjoy competition that pushes for excellence. AI has captivated me because it revolutionizes the world through facilitation and automation. I love the idea that a model can be trained like a newborn and learn continuously, sometimes surpassing human capabilities in speed and intelligence.",
-        "keywords": [
-          "passion",
-          "childhood",
-          "films",
-          "science-fiction",
-          "concurrence",
-          "IA",
-          "revolution",
-          "automatisation",
-          "learning"
-        ]
-      },
-      {
-        "title": "Academic Path",
-        "content": "I started coding at 17 with the C language. After a scientific baccalaureate in Mali, I joined ESPRIT (Higher Private School of Engineering and Technology) in Tunisia. I specialized in Artificial Intelligence starting from 2024-2025. My favorite subjects were mathematics and physics-chemistry, while philosophy interested me less. I obtained several mentions and academic awards during my studies.",
-        "keywords": [
-          "coding",
-          "C",
-          "scientific baccalaureate",
-          "ESPRIT",
-          "Tunisia",
-          "AI specialization",
-          "mathematics",
-          "physics",
-          "awards"
-        ]
-      },
-      {
-        "title": "Student Experience and Engagement",
-        "content": "I regularly participate in hackathons that I particularly enjoy. I have already been part of associations or clubs and plan to join new ones soon. The most important academic shock upon arriving in Tunisia was the difference in level compared to my home country. The main difficulty was adapting to the Tunisian language, as professors often speak in Arabic. The greatest satisfaction is seeing my projects function correctly.",
-        "keywords": [
-          "hackathons",
-          "associations",
-          "clubs",
-          "cultural shock",
-          "language",
-          "Arabic",
-          "difficulties",
-          "satisfaction",
-          "projects"
-        ]
-      },
-      {
-        "title": "Work Philosophy and Management",
-        "content": "My philosophy is 'work more to live better'. I manage stress by eating or going to a quiet place to see situations differently. Facing deadlines, pressure motivates me and I increase my pace. I am a mix of organization and chaos, but always effective. To stay disciplined, I project myself into my future self (CEO) and think about the development my country expects from me.",
-        "keywords": [
-          "philosophy",
-          "stress",
-          "deadlines",
-          "pressure",
-          "organization",
-          "chaos",
-          "efficace",
-          "discipline",
-          "motivation"
-        ]
-      },
-      {
-        "title": "Team Dynamics and Collaboration",
-        "content": "I am flexible: I can work as well alone as in a team. To manage conflicts, I analyze each person's behavior and initiate thoughtful discussions so that each member can see their problems and improve. I don't abandon a project unless I've tried everything and if it creates insurmountable problems, but generally I come back to it. I have already worked with an international team (blockchain hackathon with an Algerian and a Tunisian).",
-        "keywords": [
-          "team",
-          "alone",
-          "collaboration",
-          "conflits",
-          "abandon",
-          "projects",
-          "international",
-          "Algerian",
-          "Tunisian"
-        ]
-      },
-      {
-        "title": "Expertise in Machine Learning",
-        "content": "My first AI project was a Machine Learning project to predict health inspections. I don't have a preference between ML and Deep Learning: I choose based on data size and objectives. I master supervised, unsupervised, and reinforcement learning. I know how to select features using dimensionality reduction techniques and prevent overfitting by adding data or regularization. The most difficult concept for me was time series, but I overcame it with a connected watch project.",
-        "keywords": [
-          "machine learning",
-          "first project",
-          "health inspections",
-          "deep learning",
-          "learning",
-          "supervised",
-          "features",
-          "overfitting",
-          "time series"
-        ]
-      },
-      {
-        "title": "Expertise in Deep Learning",
-        "content": "I mainly use TensorFlow as a framework. My favorite Deep Learning model is the CNN (Convolutional Neural Networks). I have already trained models from scratch and practiced fine-tuning. I particularly explain well the different forms of learning: supervised, unsupervised, and reinforcement.",
-        "keywords": [
-          "deep learning",
-          "TensorFlow",
-          "CNN",
-          "models",
-          "training",
-          "fine-tuning",
-          "neural networks",
-          "convolution"
-        ]
-      },
-      {
-        "title": "Expertise in Computer Vision",
-        "content": "I have worked on object detection and facial recognition. I prefer YOLO (vs SSD or Faster R-CNN). I know segmentation with models like U-Net. I practice data augmentation (adding noise, etc.) to enrich datasets. I use OpenCV on my projects and have done edge deployment with Arduino and ESP32. I haven't done video tracking yet. For me, training is more difficult than dataset construction.",
-        "keywords": [
-          "computer vision",
-          "object detection",
-          "facial recognition",
-          "YOLO",
-          "segmentation",
-          "U-Net",
-          "OpenCV",
-          "Arduino",
-          "ESP32",
-          "edge deployment"
-        ]
-      },
-      {
-        "title": "Expertise in NLP",
-        "content": "I studied NLP last year and currently in the context of a course. I tested classical approaches (TF-IDF, word2vec) but not yet Transformers. I know how to do text classification and sentiment analysis. I have already created several chatbots with RAG (Retrieval-Augmented Generation), particularly in hackathons when I don't have time to train complete models. I understand the concept of embedding: representing words as vectors rather than strings.",
-        "keywords": [
-          "NLP",
-          "TF-IDF",
-          "word2vec",
-          "transformers",
-          "classification",
-          "sentiment",
-          "chatbots",
-          "RAG",
-          "embedding",
-          "vectors"
-        ]
-      },
-      {
-        "title": "Main AI Projects",
-        "content": "1. Intelligent Agricultural Drone: my longest, most technical project and the one I'm most proud of. Integrates AI to automate obstacle detection and plant recognition. Collaboration with the national meteorological service (stressful due to contractual constraints). 2. Automated Recruitment System: Deep Learning project combining Computer Vision and NLP. 3. Smart Watch: time series project. 4. Project with the Ministry of Health: demonstrating my fullstack skills.",
-        "keywords": [
-          "drone",
-          "agricultural",
-          "recruitment",
-          "automated",
-          "smartwatch",
-          "Ministry of Health",
-          "fullstack",
-          "pride",
-          "technical"
-        ]
-      },
-      {
-        "title": "Development Skills",
-        "content": "Frontend : React (preferred). Backend : Django (main choice depending on the case). I often create APIs to serve AI models in 24-48h for hackathons. I know how to use Docker, GitHub Actions and CI/CD. My coding style is a balance between clean code and speed. The project that best shows my fullstack skills is the one with the Ministry of Health.",
-        "keywords": [
-          "React",
-          "Django",
-          "APIs",
-          "Docker",
-          "CI/CD",
-          "GitHub Actions",
-          "clean code",
-          "fullstack",
-          "development"
-        ]
-      },
-      {
-        "title": "Professional and Entrepreneurial Experience",
-        "content": "I am founder and CEO of KORIA GROUP, my company that develops AI, ML, dashboards, drone systems and smart watches. I worked with the national meteorological service for my drone project (real client project). I'm looking for an internship aligned with entrepreneurship and innovation. I prefer to work in a well-established large company, ideally in the United States or China.",
-        "keywords": [
-          "KORIA GROUP",
-          "company",
-          "founder",
-          "meteorology",
-          "internship",
-          "Big company",
-          "United States",
-          "China",
-          "entrepreneurship"
-        ]
-      },
-      {
-        "title": "Methodology and Problem-Solving Approach",
-        "content": "When faced with an unclear project, I start by defining the actual need. To learn quickly, I use the Pomodoro technique. I explain AI models to non-technical people as “code that tries to understand the need.” My biggest technical challenge is currently being documented. The bugs in C in my first year particularly stuck with me.",
-        "keywords": [
-          "methodology",
-          "vague projects",
-          "Pomodoro",
-          "explanation",
-          "non-technical",
-          "technical challenge",
-          "bugs",
-          "C"
-        ]
-      },
-      {
-        "title": "Vision and Future Perspectives",
-        "content": "I want to absolutely continue my studies in Master/PhD to reach the maximum level. The AI domains that currently passion me are AI-robotics integration. In 2026, I want to explore multimodal intelligence. The next technology I want to master is that of AI robots. I see ChatGPT and LLMs as opportunities that facilitate daily life. If I created my own AI agent, it would automate my daily schedule.",
-        "keywords": [
-          "Master's degree",
-          "PhD",
-          "robotics",
-          "multimodal intelligence",
-          "2026",
-          "AI robots",
-          "ChatGPT",
-          "LLMs",
-          "AI agent",
-          "automation"
-        ]
-      },
-      {
-        "title": "Differentiation and Added Value",
-        "content": "What sets me apart: my insatiable curiosity, my adaptability, my resourcefulness and my dual Malian-Tunisian perspective. Why recruit me? I am versatile (ML, CV, NLP, fullstack), I have real experience with clients and a personal company, and I demonstrate concrete impact. My greatest personal pride is having made my mother proud of my journey.",
-        "keywords": [
-          "curiosity",
-          "adaptability",
-          "resourcefulness",
-          "polyvalence",
-          "recruitment",
-          "pride",
-          "mother",
-          "added value",
-          "differentiation"
-        ]
-      },
-      {
-        "title": "RReactions to Challenges and Failures",
-        "content": "When faced with failure, I analyze what caused the problem and advance by avoiding it as much as possible. A major failure: not being selected for a blockchain hackathon that motivated me to do more in the future. What makes me want to surpass myself: the current state of my country and seeing people of my age already advanced. I have emotional intelligence to manage difficult situations.",
-        "keywords": [
-          "failure",
-          "analysis",
-          "hackathon",
-          "blockchain",
-          "motivation",
-          "pays",
-          "emotional intelligence",
-          "challenges"
-        ]
-      },
-      {
-        "title": "Opinions on AI and Tech",
-        "content": "I see AI as a major opportunity that facilitates daily life and allows one to focus on other tasks. I don't yet have a preference between classical NLP and Transformers, having only tested the classical approach. In AI agents, what interests me is their scalability. My vision of the future of computer vision is that it will revolutionize the digital world.",
-        "keywords": [
-          "opinions",
-          "AI",
-          "opportunity",
-          "danger",
-          "scalability",
-          "AI agents",
-          "future",
-          "computer vision",
-          "revolution"
-        ]
-      }
-    ],
-    "search_index": {
-      "areas_of_expertise": [
-        "Machine Learning",
-        "Deep Learning",
-        "Computer Vision",
-        "NLP",
-        "Development Fullstack"
+    {
+      "title": "List of projects",
+      "content": "Her main project is SYSGEDOC. All projects: SYSGEDOC (AI platform deployed for Mali-Météo); TRAFIQ (traffic monitoring, Praxis Systems, Dubai); KORIA GROUP (her AI consulting startup); StartWise (multi-agent startup advisor); GabèsEye (pollution drone, H12 hackathon); Smart & Green Campus (3rd prize); Clean & Green (1st prize); Santé Connect (post-hospital monitoring); Agricultural drone / TerraMorph; Smart Recruitlent (AI hiring); Aspire (health inspections ML); Healthy Living (hospital platform); AdventureHub (social travel platform); Beauty Center Management System (C++/Qt).",
+      "keywords": [
+        "projects",
+        "projets"
       ],
-      "technologies": [
-        "TensorFlow",
-        "React",
-        "Django",
-        "Docker",
-        "OpenCV",
+      "always": true
+    },
+    {
+      "title": "Education and certifications",
+      "content": "Engineering degree in Computer Science, Artificial Intelligence specialization, ESPRIT, Tunis, 2022 to 2027 (expected). Scientific Baccalaureate, Institut Vito S (LVSK), Bamako, Mali, 2022. NVIDIA Deep Learning Institute certificates: Building Transformer-Based NLP Applications (2026), Building AI Agents with Multimodal Models (2025), Generative AI with Diffusion Models (2025), Fundamentals of Deep Learning (2024). Reinforcement Learning, ESPRIT LearnLab (2026). Hedera Certified Developer Associate (2026).",
+      "keywords": [
+        "education",
+        "formation",
+        "études",
+        "diplôme",
+        "degree",
+        "school",
+        "école",
+        "ESPRIT",
+        "certifications",
+        "certificats",
+        "NVIDIA"
+      ]
+    },
+    {
+      "title": "Professional experience",
+      "content": "AI Engineering Intern at Praxis Systems, Dubai (June to July 2026): TRAFIQ platform. Founder and Technical Lead of KORIA GROUP, Tunis (since January 2026). AI and IoT Intern at SIKANET, Bamako, with Mali-Météo (June to August 2025): TerraMorph agricultural drone. Full-Stack Developer Intern at LogoneDigital (August to September 2024): LearnRoom, an exam archive platform with Django and a REST API. Project Management Intern at EABTP, Bamako (July to August 2023).",
+      "keywords": [
+        "experience",
+        "expérience",
+        "internships",
+        "stages",
+        "work",
+        "travail",
+        "entreprise",
+        "company",
+        "Dubai",
+        "Dubaï"
+      ]
+    },
+    {
+      "title": "Awards",
+      "content": "Best Oral Presentation Award at the EBC'2025 international conference (ASTEE, Hammamet) for 'An integrated approach to agricultural monitoring based on AI and smart drones'. 1st prize at the Clean & Green hackathon (2025). 3rd prize at Smart & Green Campus, ESPRIT (2026).",
+      "keywords": [
+        "awards",
+        "prix",
+        "prizes",
+        "hackathon",
+        "distinctions",
+        "conference"
+      ]
+    },
+    {
+      "title": "Skills",
+      "content": "AI and data: PyTorch, TensorFlow, Scikit-learn, XGBoost, Prophet, LSTM, YOLOv8, Transformers, LangGraph, RAG, explainable AI (EigenCAM, LIME, SHAP). Development: Python, Java, C/C++, JavaScript, SQL, Django, FastAPI, Spring Boot, Next.js, React, Flutter. IoT and tools: ESP32, ESP8266, Arduino, sensors, drones, Docker, Git, Linux, PostgreSQL, Supabase.",
+      "keywords": [
+        "skills",
+        "compétences",
+        "technologies",
+        "outils",
+        "tools",
+        "programming",
+        "langages",
+        "python"
+      ]
+    },
+    {
+      "title": "Languages and leadership",
+      "content": "French: fluent. English: B2. Bambara: native. Member of the IEEE AI and Robotics division since 2025. General Secretary of ABL ESPRIT in 2023-2024.",
+      "keywords": [
+        "languages",
+        "langues",
+        "english",
+        "anglais",
+        "french",
+        "français",
+        "bambara",
+        "leadership",
+        "engagement",
+        "IEEE"
+      ]
+    },
+    {
+      "title": "SYSGEDOC — AI Platform for Mali-Météo",
+      "content": "Six-module AI platform designed and deployed for Mali-Météo, the national meteorological agency of Mali. SYSGEDOC brings document management, AI assistance and climate forecasting together in a single platform. 1. Semantic search: OCR, embeddings and a vector database. 2. RAG assistant: answers with cited sources and relevance scores, voice input with Whisper. 3. Forecasting: drought (SPI index, Prophet, 12 months) and rainfall (XGBoost, 7 days), with an alert map. 4. Scientific watch: AI-scored publications from arXiv, OpenAlex and Semantic Scholar. 5. Administrative mail with e-signature. 6. Electronic archiving with mobile scanning. Role: AI & Full-Stack Engineer. Year: 2026. Status: Deployed. Technologies: RAG, OCR, Claude, Whisper, Supabase, Next.js, Prophet, XGBoost. Highlights: Deployed for a national agency; Verifiable answers: every source is cited; Security: JWT, RLS, 7 roles and an audit log; Two climate forecasting models.",
+      "keywords": [
+        "sysgedoc",
+        "RAG",
+        "OCR",
+        "Claude",
+        "Whisper",
+        "Supabase",
+        "Next.js",
+        "Prophet",
+        "XGBoost"
+      ]
+    },
+    {
+      "title": "TRAFIQ — Intelligent Traffic Monitoring",
+      "content": "Road incident detection with computer vision and explainable AI, built during my internship at Praxis Systems in Dubai. TRAFIQ analyses video streams to spot road incidents and help operators react. My contribution is the AI side: a YOLO detector spots events, a vision LLM describes the scene, and a LangGraph agent assesses the risk and writes a report. Explainability methods show what drove each decision. Role: AI Engineering Intern. Year: 2026. Status: Internship. Technologies: YOLO, Vision LLM, LangGraph, EigenCAM, LIME, SHAP. Highlights: International internship, in English; YOLO + vision LLM + LangGraph agent pipeline; Explainable AI: EigenCAM, LIME, SHAP; Real-time dashboard.",
+      "keywords": [
+        "trafiq",
         "YOLO",
-        "Arduino",
-        "ESP32"
-      ],
-      "flagship_projects": [
-        "Agricultural Drone",
-        "Automated Recruitment",
-        "Smartwatch",
-        "Ministry of Health"
-      ],
-      "entreprises": [
-        "KORIA GROUP",
-        "Weather Service"
-      ],
-      "countries": [
-        "Mali",
-        "Tunisia",
-        "United States",
-        "China"
-      ],
-      "personality_traits": [
-        "ambitious",
-        "courageous",
-        "smart",
-        "introverted",
-        "curious",
-        "adaptable"
+        "Vision LLM",
+        "LangGraph",
+        "EigenCAM",
+        "LIME",
+        "SHAP"
+      ]
+    },
+    {
+      "title": "KORIA GROUP — AI Consulting Startup",
+      "content": "My AI consulting startup, focused on agriculture and Africa, with its own full-stack platform online. I founded KORIA GROUP to make AI useful to African organisations, especially in agriculture. I lead the platform's technical side: Next.js website and dashboard, Django REST API, JWT authentication and a PostgreSQL database. Role: Founder & Technical Lead. Year: 2026. Status: Online. Technologies: Next.js, Django REST, PostgreSQL, JWT, React. Highlights: Founder and technical lead; Full-stack platform deployed online; AI consulting, AgTech and Africa.",
+      "keywords": [
+        "koriaGroup",
+        "Next.js",
+        "Django REST",
+        "PostgreSQL",
+        "JWT",
+        "React"
+      ]
+    },
+    {
+      "title": "StartWise — Multi-Agent Startup Advisor",
+      "content": "A LLaMA 3 orchestrator coordinates six specialised agents to advise entrepreneurs. StartWise supports founders with several agents rather than a single chatbot. The orchestrator analyses the request, hands it to the right agents, then combines their answers. A FAISS vector index serves as their memory. Role: AI Engineer. Year: 2026. Status: Academic. Technologies: LLaMA 3, FAISS, Multi-Agent, RAG, Python. Highlights: Orchestrator and six specialised agents; FAISS vector memory; ESPRIT academic project.",
+      "keywords": [
+        "startwise",
+        "LLaMA 3",
+        "FAISS",
+        "Multi-Agent",
+        "RAG",
+        "Python"
+      ]
+    },
+    {
+      "title": "GabèsEye — Pollution Monitoring Drone",
+      "content": "Pollution monitoring with a drone, image segmentation and forecasting, built at the H12 hackathon. GabèsEye combines drone images with AI models to track pollution. U-Net and YOLOv8 locate affected areas; LSTM, Prophet and XGBoost estimate how they will evolve. Role: AI Engineer (team). Year: 2026. Status: Hackathon. Technologies: U-Net, YOLOv8, LSTM, Prophet, XGBoost, Drone. Highlights: Segmentation with U-Net and YOLOv8; Forecasting with LSTM, Prophet and XGBoost; Prototype built at a hackathon.",
+      "keywords": [
+        "gabesEye",
+        "U-Net",
+        "YOLOv8",
+        "LSTM",
+        "Prophet",
+        "XGBoost",
+        "Drone"
+      ]
+    },
+    {
+      "title": "Smart & Green Campus — 3rd Prize",
+      "content": "Connected campus combining a Cisco network, ESP32 sensors and AI agents for security and energy. This project links a campus's infrastructure to AI agents. ESP32 sensors send data over a Cisco network; the agents use it to improve security and reduce energy consumption. Role: AI & IoT Engineer (team). Year: 2026. Status: 3rd Prize. Technologies: Cisco, ESP32, IoT, AI Agents. Highlights: 3rd prize, ESPRIT 2026; Network, sensors and AI combined; Agents for security and energy.",
+      "keywords": [
+        "smartGreenCampus",
+        "Cisco",
+        "ESP32",
+        "IoT",
+        "AI Agents"
+      ]
+    },
+    {
+      "title": "Clean & Green — 1st Prize",
+      "content": "Waste detection with computer vision (ResNet50) and a mobile app, built in 48 hours. Our team won the Clean & Green hackathon with a mobile app that recognises waste. The ResNet50 model and the app were built in 48 hours. Role: AI Engineer (team). Year: 2025. Status: 1st Prize. Technologies: ResNet50, Mobile App, Computer Vision. Highlights: 1st prize, 2025 hackathon; Image classification with ResNet50; Mobile app delivered in 48 hours.",
+      "keywords": [
+        "cleanGreen",
+        "ResNet50",
+        "Mobile App",
+        "Computer Vision"
+      ]
+    },
+    {
+      "title": "Santé Connect — AI-Driven Post-Hospitalization Monitoring",
+      "content": "Innovative telemedicine system developed with the Ministry of Health (Tunisia) and ESPRIT. Key features: ESP8266 connected watch with MAX30102 sensors (heart rate + SpO₂); ClinicalBERT AI agents for clinical analysis and risk detection; Medical OCR for prescription extraction; 24/7 patient chatbot; Real-time medical dashboards. Role: AI Engineer. Year: 2025. Status: Prototype. Technologies: ESP8266, MAX30102, FastAPI, ClinicalBERT, React, PPG-DaLiA.",
+      "keywords": [
+        "santé",
+        "health",
+        "montre",
+        "watch",
+        "ESP8266",
+        "MAX30102",
+        "FastAPI",
+        "ClinicalBERT",
+        "React",
+        "PPG-DaLiA"
+      ]
+    },
+    {
+      "title": "Agricultural Monitoring Drone",
+      "content": "Intelligent drone system for agricultural and environmental monitoring with edge AI. Key features: ESP32-CAM high-resolution aerial image capture; YOLOv5 for crop detection and hydric stress identification; Real-time processing with edge computing; Integration with Meteorological Service. Role: AI & IoT Engineer. Year: 2025. Status: Prototype. Technologies: ESP32-CAM, YOLOv5, OpenCV, Python, IoT.",
+      "keywords": [
+        "TerraMorph",
+        "agriculture",
+        "SIKANET",
+        "Mali-Météo",
+        "ESP32-CAM",
+        "YOLOv5",
+        "OpenCV",
+        "Python",
+        "IoT"
+      ]
+    },
+    {
+      "title": "Smart Recruitlent — Intelligent Hiring System",
+      "content": "Complete recruitment platform with multimodal AI for automated candidate evaluation. Key features: AI chatbot with semantic embeddings; 5,554 CVs processed (3,258 PDF + 2,296 DOCX); Semantic matching with BGE-M3; Automatic shortlisting with LLaMA 3.1; Virtual interview analysis (voice + vision). Role: AI Engineer. Year: 2025. Status: Completed. Technologies: LLaMA 3, BGE-M3, YOLOv8, Whisper, VGG19, CrewAI.",
+      "keywords": [
+        "recrutement",
+        "recruitment",
+        "CV",
+        "ACTIA",
+        "LLaMA 3",
+        "BGE-M3",
+        "YOLOv8",
+        "Whisper",
+        "VGG19",
+        "CrewAI"
+      ]
+    },
+    {
+      "title": "Aspire — Health Inspections ML Platform",
+      "content": "Predictive analytics platform for health inspections using 300,000+ records. Key features: Regression models for violation severity prediction; Classification for at-risk establishment identification; Time series forecasting for inspection trends; Real-time KPI dashboards. Role: AI Engineer. Year: 2024. Status: Completed. Technologies: Python, Scikit-learn, XGBoost, Pandas, Time Series Analysis.",
+      "keywords": [
+        "inspections",
+        "santé",
+        "Python",
+        "Scikit-learn",
+        "XGBoost",
+        "Pandas",
+        "Time Series Analysis"
+      ]
+    },
+    {
+      "title": "Healthy Living — Predictive Health Platform",
+      "content": "Django web application for hospital patient management with AI-powered emergency prioritization. Key features: Multi-role authentication; Complete patient data management; AI-based emergency prioritization; 24/7 patient chatbot with Kommunicate; Readmission prediction model. Role: AI & Web Developer. Year: 2024. Status: Completed. Technologies: Django, Python, Transformers, NLP, Bootstrap.",
+      "keywords": [
+        "hôpital",
+        "hospital",
+        "Django",
+        "Python",
+        "Transformers",
+        "NLP",
+        "Bootstrap"
+      ]
+    },
+    {
+      "title": "AdventureHub — Social Travel Platform",
+      "content": "Full-stack platform combining social networking with tourism services. Key features: Differentiated user profiles (travelers/agencies); E-commerce with inventory management; Event management system; Complaint ticketing system; Social feed for travel tips. Role: Full-Stack Developer. Year: 2024. Status: Completed. Technologies: PHP OOP, MySQL, PDO, HTML5/CSS3, JavaScript.",
+      "keywords": [
+        "voyage",
+        "travel",
+        "PHP OOP",
+        "MySQL",
+        "PDO",
+        "HTML5/CSS3",
+        "JavaScript"
+      ]
+    },
+    {
+      "title": "Beauty Center Management System",
+      "content": "Professional desktop application (15,000+ lines in C++/Qt) for beauty salon management. Key features: Client management with validation and photos; Dynamic employee scheduling; Service catalog and pricing; Interactive appointment calendar; Inventory management; Loyalty system (Bronze/Silver/Gold); Real-time dashboards. Role: Software Developer. Year: 2023. Status: Completed. Technologies: C++17, Qt 5.9, SQLite, MVC Architecture.",
+      "keywords": [
+        "desktop",
+        "salon",
+        "C++17",
+        "Qt 5.9",
+        "SQLite",
+        "MVC Architecture"
       ]
     }
-  }
+  ]
 }
