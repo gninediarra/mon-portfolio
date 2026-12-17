@@ -15,7 +15,7 @@ const TEXTS = {
     error: 'The assistant is unavailable right now. You can email Gniné at manediarra100@gmail.com.',
     limited: 'Too many questions at once. Please try again in a minute.',
     welcome: "Hi! I'm Gniné's AI assistant. Ask me about her projects, skills or background.",
-    suggestions: ['What is SYSGEDOC?', 'What is her experience with AI agents?', 'Which awards has she won?'],
+    suggestions: ['Why should we hire her?', 'What is her experience with AI agents?', 'Compare SYSGEDOC and TRAFIQ'],
   },
   fr: {
     title: 'Assistant IA de Gniné',
@@ -26,7 +26,7 @@ const TEXTS = {
     error: "L'assistant est indisponible pour le moment. Vous pouvez écrire à Gniné : manediarra100@gmail.com.",
     limited: 'Trop de questions à la fois. Réessayez dans une minute.',
     welcome: "Bonjour ! Je suis l'assistant IA de Gniné. Posez-moi vos questions sur ses projets, ses compétences ou son parcours.",
-    suggestions: ["Qu'est-ce que SYSGEDOC ?", 'Quelle est son expérience avec les agents IA ?', 'Quels prix a-t-elle gagnés ?'],
+    suggestions: ['Pourquoi la recruter ?', 'Quelle est son expérience avec les agents IA ?', 'Compare SYSGEDOC et TRAFIQ'],
   },
   ar: {
     title: 'مساعد جنيه الذكي',
@@ -37,7 +37,7 @@ const TEXTS = {
     error: 'المساعد غير متاح حالياً. يمكنك مراسلة جنيه: manediarra100@gmail.com',
     limited: 'أسئلة كثيرة دفعة واحدة. حاول مرة أخرى بعد دقيقة.',
     welcome: 'مرحباً! أنا المساعد الذكي لجنيه. اسألني عن مشاريعها أو مهاراتها أو مسيرتها.',
-    suggestions: ['ما هو SYSGEDOC؟', 'ما هي خبرتها مع وكلاء الذكاء الاصطناعي؟', 'ما هي الجوائز التي فازت بها؟'],
+    suggestions: ['لماذا نوظفها؟', 'ما هي خبرتها مع وكلاء الذكاء الاصطناعي؟', 'قارن بين SYSGEDOC وTRAFIQ'],
   },
 };
 TEXTS.bm = { ...TEXTS.fr, title: 'Gniné ka IA Ladon' };
