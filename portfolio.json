@@ -100,8 +100,56 @@
       ]
     },
     {
+      "title": "Strengths",
+      "content": "Delivers complete systems, from data and models to the deployed interface. SYSGEDOC is the best example. Wide technical range: LLM agents and RAG, computer vision, time series, full-stack development and connected devices. Works with real organisations: Mali-Météo, Praxis Systems in Dubai, SIKANET. Cares about verifiable AI: cited sources in SYSGEDOC, EigenCAM, LIME and SHAP in TRAFIQ. Communicates well: best oral presentation award at EBC'2025. Initiative: founded KORIA GROUP while studying.",
+      "keywords": [
+        "strengths",
+        "forces",
+        "qualités",
+        "atouts",
+        "why hire",
+        "pourquoi recruter",
+        "embaucher",
+        "value"
+      ]
+    },
+    {
+      "title": "What she is currently developing",
+      "content": "English: she has a B2 level, completed an internship in English in Dubai, and keeps training towards a higher level. Research: her background is mostly applied engineering, and she now wants to deepen research methods through a research internship, then a Master's or PhD. Experience: she is still a student, so her professional experience comes from internships, her startup and projects rather than a long-term position.",
+      "keywords": [
+        "weaknesses",
+        "weakness",
+        "flaws",
+        "defaults",
+        "défauts",
+        "defauts",
+        "points faibles",
+        "faiblesses",
+        "à améliorer",
+        "improve",
+        "limits",
+        "limites"
+      ]
+    },
+    {
+      "title": "Goals",
+      "content": "She is looking for an end-of-studies or research internship in applied AI, and wishes to continue with a Master's or PhD. Topics that interest her most: multimodal document intelligence, LLM agents, computer vision and explainable AI. She wants her work to be useful in Africa, in particular in Mali.",
+      "keywords": [
+        "goals",
+        "objectifs",
+        "ambitions",
+        "future",
+        "avenir",
+        "projet professionnel",
+        "motivation",
+        "recherche",
+        "master",
+        "phd"
+      ]
+    },
+    {
       "title": "SYSGEDOC — AI Platform for Mali-Météo",
-      "content": "Six-module AI platform designed and deployed for Mali-Météo, the national meteorological agency of Mali. SYSGEDOC brings document management, AI assistance and climate forecasting together in a single platform. 1. Semantic search: OCR, embeddings and a vector database. 2. RAG assistant: answers with cited sources and relevance scores, voice input with Whisper. 3. Forecasting: drought (SPI index, Prophet, 12 months) and rainfall (XGBoost, 7 days), with an alert map. 4. Scientific watch: AI-scored publications from arXiv, OpenAlex and Semantic Scholar. 5. Administrative mail with e-signature. 6. Electronic archiving with mobile scanning. Role: AI & Full-Stack Engineer. Year: 2026. Status: Deployed. Technologies: RAG, OCR, Claude, Whisper, Supabase, Next.js, Prophet, XGBoost. Highlights: Deployed for a national agency; Verifiable answers: every source is cited; Security: JWT, RLS, 7 roles and an audit log; Two climate forecasting models.",
+      "content": "Six-module AI platform designed and deployed for Mali-Météo, the national meteorological agency of Mali. SYSGEDOC brings document management, AI assistance and climate forecasting together in a single platform. 1. Semantic search: OCR, embeddings and a vector database. 2. RAG assistant: answers with cited sources and relevance scores, voice input with Whisper. 3. Forecasting: drought (SPI index, Prophet, 12 months) and rainfall (XGBoost, 7 days), with an alert map. 4. Scientific watch: AI-scored publications from arXiv, OpenAlex and Semantic Scholar. 5. Administrative mail with e-signature. 6. Electronic archiving with mobile scanning. Role: AI & Full-Stack Engineer. Year: 2026. Status: Deployed. Technologies: RAG, OCR, Claude, Whisper, Supabase, Next.js, Prophet, XGBoost. Highlights: Deployed for a national agency; Verifiable answers: every source is cited; Security: JWT, RLS, 7 roles and an audit log; Two climate forecasting models. This is her most complete project: a single platform for a national agency, whereas StartWise is an academic multi-agent system.",
       "keywords": [
         "sysgedoc",
         "RAG",
