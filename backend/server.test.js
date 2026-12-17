@@ -3,7 +3,7 @@ const { test, before, after } = require('node:test');
 const assert = require('node:assert');
 const http = require('node:http');
 
-let groq, server, url, lastBody, fail = false;
+let groq, server, url, lastBody, models = [], fail = false, quota = false;
 const listen = s => new Promise(r => s.listen(0, '127.0.0.1', () => r(`http://127.0.0.1:${s.address().port}`)));
 
 before(async () => {
@@ -12,8 +12,10 @@ before(async () => {
     req.on('data', c => { raw += c; });
     req.on('end', () => {
       lastBody = JSON.parse(raw);
-      res.writeHead(fail ? 400 : 200, { 'content-type': 'application/json' });
-      res.end(JSON.stringify(fail ? { error: { message: 'secret detail' } } : { choices: [{ message: { content: 'Hello' } }] }));
+      models.push(lastBody.model);
+      const down = fail || (quota && lastBody.model.endsWith('120b'));
+      res.writeHead(down ? 429 : 200, { 'content-type': 'application/json' });
+      res.end(JSON.stringify(down ? { error: { message: 'secret detail' } } : { choices: [{ message: { content: 'Her main project is **SYSGEDOC**.' } }] }));
     });
   });
   process.env.GROQ_BASE_URL = await listen(groq);
@@ -35,8 +37,9 @@ test('answers with the matching project in context and keeps history', async () 
   const res = await post(ask('Parle-moi de SYSGEDOC'), '10.0.0.1');
   const data = await res.json();
   assert.equal(res.status, 200);
-  assert.equal(data.response, 'Hello');
-  assert.match(data.sources[0], /SYSGEDOC/);
+  assert.match(data.response, /SYSGEDOC/);
+  assert.deepEqual(data.sources, ['SYSGEDOC']);
+  assert.match(lastBody.messages[0].content, /What she is currently developing/);
   assert.match(lastBody.messages[0].content, /drought/);
   await post(ask('Et la sécurité ?'), '10.0.0.1');
   assert.equal(lastBody.messages.length, 4);
@@ -75,4 +78,13 @@ test('limits each visitor separately', async () => {
 test('knowledge base holds no private details', () => {
   const text = JSON.stringify(require('../portfolio.json'));
   assert.doesNotMatch(text, /jealous|born|millions|2005|\+216|not yet Transformers/i);
+});
+
+test('falls back to the smaller model when the main one is over quota', async () => {
+  quota = true; models = [];
+  const res = await post(ask('Quels sont ses défauts ?'), '10.0.0.6');
+  quota = false;
+  assert.equal(res.status, 200);
+  assert.deepEqual(models, ['openai/gpt-oss-120b', 'openai/gpt-oss-20b']);
+  assert.match(lastBody.messages[0].content, /What she is currently developing/);
 });

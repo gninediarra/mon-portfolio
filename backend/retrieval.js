@@ -36,8 +36,16 @@ function createIndex(documents) {
     return sum + idf * (f * 2.2) / (f + 1.2 * (0.25 + 0.75 * d.length / average));
   }, 0);
 
+  const asText = list => list.map(d => `[${d.title}]\n${d.content}`).join('\n\n');
+
   return {
     size: docs.length,
+    full: asText(docs),
+    // Projects named in an answer, shown to the visitor as its sources.
+    cited: answer => docs
+      .filter(d => d.title.includes(' — ') && normalize(answer).includes(normalize(d.title.split(' — ')[0])))
+      .map(d => d.title.split(' — ')[0])
+      .slice(0, 4),
     search(question, topK = 4) {
       const words = [...new Set(tokenize(question))];
       const hits = docs.filter(d => !d.always)
@@ -49,8 +57,8 @@ function createIndex(documents) {
       // The profile and the list of projects are always given, so general questions work in any language.
       const selected = [...docs.filter(d => d.always), ...hits];
       return {
-        context: selected.map(d => `[${d.title}]\n${d.content}`).join('\n\n'),
-        sources: hits.slice(0, 2).map(d => d.title),
+        context: asText(selected),
+        titles: hits.map(d => d.title),
       };
     },
   };
