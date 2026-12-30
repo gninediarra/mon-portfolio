@@ -17,7 +17,7 @@
     },
     {
       "title": "List of projects",
-      "content": "Her main project is SYSGEDOC. All projects: SYSGEDOC (AI platform deployed for Mali-Météo); TRAFIQ (traffic monitoring, Praxis Systems, Dubai); KORIA GROUP (her AI consulting startup); StartWise (multi-agent startup advisor); GabèsEye (pollution drone, H12 hackathon); Smart & Green Campus (3rd prize); Clean & Green (1st prize); Santé Connect (post-hospital monitoring); TerraMorph (agricultural drone, SIKANET with Mali-Météo); LearnRoom (exam archive platform, LogoneDigital); Smart Recruitment (AI hiring); Aspire (health inspections ML); Healthy Living (hospital platform); AdventureHub (social travel platform); Beauty Center Management System (C++/Qt).",
+      "content": "Her main project is SYSGEDOC. All projects: SYSGEDOC (AI platform deployed for Mali-Météo); TRAFIQ, renamed TRAVIGI (traffic monitoring, Praxis Systems, Dubai); KORIA GROUP (her AI consulting startup); StartWise (multi-agent startup advisor); GabèsEye (pollution drone, H12 hackathon); Smart & Green Campus (3rd prize); Clean & Green (1st prize); Santé Connect (post-hospital monitoring); TerraMorph (agricultural drone, SIKANET with Mali-Météo); LearnRoom (exam archive platform, LogoneDigital); Smart Recruitment (AI hiring); Aspire (health inspections ML); Healthy Living (hospital platform); AdventureHub (social travel platform); Beauty Center Management System (C++/Qt).",
       "keywords": [
         "projects",
         "projets"
@@ -59,7 +59,7 @@
     },
     {
       "title": "Awards",
-      "content": "Best Oral Presentation Award at the EBC'2025 international conference (ASTEE, Hammamet) for 'An integrated approach to agricultural monitoring based on AI and smart drones'. 1st prize at the Clean & Green hackathon (2025). 3rd prize at Smart & Green Campus, ESPRIT (2026).",
+      "content": "Best Oral Presentation Award at the EBC'2025 international conference (ASTEE, Hammamet) for 'An integrated approach to agricultural monitoring based on AI and smart drones', which presented her TerraMorph drone project. 1st prize at the Clean & Green hackathon (2025). 3rd prize at Smart & Green Campus, ESPRIT (2026).",
       "keywords": [
         "awards",
         "prix",
@@ -164,7 +164,7 @@
     },
     {
       "title": "TRAFIQ — Intelligent Traffic Monitoring",
-      "content": "Road incident detection with computer vision and explainable AI, built during my internship at Praxis Systems in Dubai. TRAFIQ analyses video streams to spot road incidents and help operators react. My contribution is the AI side: a YOLO detector spots events, a vision LLM describes the scene, and a LangGraph agent assesses the risk and writes a report. Explainability methods show what drove each decision. Role: AI Engineering Intern. Year: 2026. Status: Internship. Technologies: YOLO, Vision LLM, LangGraph, EigenCAM, LIME, SHAP. Highlights: International internship, in English; YOLO + vision LLM + LangGraph agent pipeline; Explainable AI: EigenCAM, LIME, SHAP; Real-time dashboard.",
+      "content": "Road incident detection with computer vision and explainable AI, built during my internship at Praxis Systems in Dubai. TRAFIQ analyses video streams to spot road incidents and help operators react. My contribution is the AI side: a YOLO detector spots events, a vision LLM describes the scene, and a LangGraph agent assesses the risk and writes a report. Explainability methods show what drove each decision. The platform was renamed TRAVIGI at the request of her internship supervisor. Role: AI Engineering Intern. Year: 2026. Status: Internship. Technologies: YOLO, Vision LLM, LangGraph, EigenCAM, LIME, SHAP. Highlights: International internship, in English; YOLO + vision LLM + LangGraph agent pipeline; Explainable AI: EigenCAM, LIME, SHAP; Real-time dashboard.",
       "keywords": [
         "trafiq",
         "YOLO",
@@ -172,7 +172,8 @@
         "LangGraph",
         "EigenCAM",
         "LIME",
-        "SHAP"
+        "SHAP",
+        "TRAVIGI"
       ]
     },
     {
@@ -251,7 +252,7 @@
     },
     {
       "title": "TerraMorph — Smart Agricultural Drone",
-      "content": "Internship project at SIKANET (Bamako), carried out with Mali-Météo, June to August 2025: an ESP32 agricultural drone to monitor crops from the air and from the ground. Soil measurements with NPK and pH sensors, located by GPS; aerial images with an ESP32-CAM; plant disease detection with EfficientNet; object detection with YOLOv5 and image processing with OpenCV. Architecture: the ESP32-CAM and sensors send data over WiFi/RF to a ground computer that runs the AI models, because the ESP32 cannot run heavy deep learning models. Role: AI & IoT Intern. Year: 2025. Status: Internship prototype. A demo video is on the portfolio.",
+      "content": "Internship project at SIKANET (Bamako), carried out with Mali-Météo, June to August 2025: an ESP32 agricultural drone to monitor crops from the air and from the ground. Soil measurements with NPK and pH sensors, located by GPS; aerial images with an ESP32-CAM; plant disease detection with EfficientNet; object detection with YOLOv5 and image processing with OpenCV. Architecture: the ESP32-CAM and sensors send data over WiFi/RF to a ground computer that runs the AI models, because the ESP32 cannot run heavy deep learning models. This work won the Best Oral Presentation Award at the EBC'2025 international conference (ASTEE, Hammamet). Role: AI & IoT Intern. Year: 2025. Status: Internship prototype. A demo video is on the portfolio.",
       "keywords": [
         "TerraMorph",
         "drone",
@@ -269,7 +270,10 @@
         "OpenCV",
         "plant disease",
         "maladies des plantes",
-        "IoT"
+        "IoT",
+        "EBC'2025",
+        "award",
+        "prix"
       ]
     },
     {
