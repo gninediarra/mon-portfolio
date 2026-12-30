@@ -190,7 +190,7 @@
     },
     {
       "title": "StartWise — Multi-Agent Startup Advisor",
-      "content": "A LLaMA 3 orchestrator coordinates six specialised agents to advise entrepreneurs. StartWise supports founders with several agents rather than a single chatbot. The orchestrator analyses the request, hands it to the right agents, then combines their answers. A FAISS vector index serves as their memory. Role: AI Engineer. Year: 2026. Status: Academic. Technologies: LLaMA 3, FAISS, Multi-Agent, RAG, Python. Highlights: Orchestrator and six specialised agents; FAISS vector memory; ESPRIT academic project.",
+      "content": "A LLaMA 3 orchestrator coordinates six specialised agents to advise entrepreneurs. StartWise supports founders with several agents rather than a single chatbot. The orchestrator analyses the request, hands it to the right agents, then combines their answers. A FAISS vector index serves as their memory. Her contribution: she designed the Marketing agent (brand identity, positioning strategy, logo and visual generation, reports sent via Telegram), tested the platform end to end on very different cases (a luxury perfume brand and a biotech start-up), and prepared the pitch, the demo and the documentation. Role: AI Engineer. Year: 2026. Status: Academic. Technologies: LLaMA 3, FAISS, Multi-Agent, RAG, Python. Highlights: Orchestrator and six specialised agents; FAISS vector memory; ESPRIT academic project.",
       "keywords": [
         "startwise",
         "LLaMA 3",
@@ -202,7 +202,7 @@
     },
     {
       "title": "GabèsEye — Pollution Monitoring Drone",
-      "content": "Pollution monitoring with a drone, image segmentation and forecasting, built at the H12 hackathon. GabèsEye combines drone images with AI models to track pollution. U-Net and YOLOv8 locate affected areas; LSTM, Prophet and XGBoost estimate how they will evolve. Role: AI Engineer (team). Year: 2026. Status: Hackathon. Technologies: U-Net, YOLOv8, LSTM, Prophet, XGBoost, Drone. Highlights: Segmentation with U-Net and YOLOv8; Forecasting with LSTM, Prophet and XGBoost; Prototype built at a hackathon.",
+      "content": "Pollution monitoring with a drone, image segmentation and forecasting, built at the H12 hackathon. GabèsEye combines drone images with AI models to track pollution. U-Net and YOLOv8 locate affected areas; LSTM, Prophet and XGBoost estimate how they will evolve. Her contribution: all the AI work, from training the segmentation models to the forecasts; her teammates built the application. Role: AI Engineer (team). Year: 2026. Status: Hackathon. Technologies: U-Net, YOLOv8, LSTM, Prophet, XGBoost, Drone. Highlights: Segmentation with U-Net and YOLOv8; Forecasting with LSTM, Prophet and XGBoost; Prototype built at a hackathon.",
       "keywords": [
         "gabesEye",
         "U-Net",
@@ -278,7 +278,7 @@
     },
     {
       "title": "LearnRoom — Exam Archive Platform",
-      "content": "Exam archive platform designed and deployed by Gniné during her full-stack developer internship at LogoneDigital (August to September 2024). LearnRoom gathers past exam papers in one place so that students can find and consult them easily. Built with a Django back end and a REST API, from design to deployment. Role: Full-Stack Developer Intern. Year: 2024. Status: Internship.",
+      "content": "Exam archive platform designed and deployed by Gniné during her full-stack developer internship at LogoneDigital (August to September 2024). LearnRoom gathers past exam papers in one place so that students can find and consult them easily. Built with a Django back end and a REST API, from design to deployment. Role: Full-Stack Developer Intern. Year: 2024. Status: Internship. A demo video is on the portfolio.",
       "keywords": [
         "learnroom",
         "exam",
