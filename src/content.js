@@ -4,7 +4,7 @@ export const CATEGORIES = {
   sysgedoc: ["agents", "data", "web"], trafiq: ["vision", "agents"], koriaGroup: ["web"], startwise: ["agents"],
   gabesEye: ["vision", "data"], smartGreenCampus: ["iot", "agents"], cleanGreen: ["vision"],
   santeConnect: ["iot", "agents"], droneProject: ["vision", "iot"], smartRecruitment: ["agents", "vision"],
-  aspireHealth: ["data"], healthyLiving: ["web", "data"], adventureHub: ["web"], beautyCenterMgmt: ["web"],
+  aspireHealth: ["data"], healthyLiving: ["web", "data"], adventureHub: ["web"], beautyCenterMgmt: ["web"], learnRoom: ["web"],
 };
 
 const fr = {
@@ -42,7 +42,7 @@ const fr = {
     "AI & Web Developer": "Développeuse IA & web", "Full-Stack Developer": "Développeuse full-stack", "Software Developer": "Développeuse logiciel",
     "Depuis / Since": "Depuis", "Pluie / Rain (days)": "Prévision pluie (jours)", "Prix / Prize": "Prix", "Prévision": "Modèles de prévision",
     "Rôles / Roles": "Rôles", "SPI (mois / months)": "Prévision sécheresse (mois)", "Stage / Internship": "Stage", "Vision": "Modèles de vision", "XAI": "Méthodes XAI",
-    "Dubai": "Dubaï", "Africa": "Afrique",
+    "Dubai": "Dubaï", "Africa": "Afrique", "Full-Stack Developer Intern": "Stagiaire développeuse full-stack",
   },
 };
 
@@ -80,7 +80,7 @@ const en = {
     "Prix / Prize": "Prize", "Profils": "User profiles", "Précision": "Accuracy", "Prédiction": "Prediction", "Prévision": "Forecast models",
     "Réduction admin": "Less admin work", "Région": "Region", "Réseau": "Network", "Rôles / Roles": "User roles", "Rôles utilisateurs": "User roles",
     "SPI (mois / months)": "Drought forecast (months)", "Stage / Internship": "Internship", "Tables SQL": "SQL tables", "Tech IA/vision": "AI/vision tools",
-    "Vision": "Vision models", "XAI": "XAI methods", "Établissements": "Establishments", "Optimisée": "Optimised", "Réadmission": "Readmission",
+    "Vision": "Vision models", "XAI": "XAI methods", "Partenaire": "Partner", "Ministère": "Ministry", "Capteur": "Sensor", "Langage": "Language", "Full-Stack Developer Intern": "Full-Stack Developer Intern", "Établissements": "Establishments", "Optimisée": "Optimised", "Réadmission": "Readmission",
   },
 };
 
@@ -148,7 +148,7 @@ const bm = {
     "AI & IoT Engineer (team)": "IA & IoT injeniyɛri (jɛkulu)", "AI & IoT Engineer": "IA & IoT injeniyɛri",
     "AI & Web Developer": "IA & web developpeur", "Full-Stack Developer": "Full-stack developpeur", "Software Developer": "Lojisiyɛli developpeur",
     "Depuis / Since": "Kabini", "Prix / Prize": "Sara", "Rôles / Roles": "Jɔyɔrɔw", "Stage / Internship": "Stage",
-    "Pluie / Rain (days)": "Sanji (tile)", "SPI (mois / months)": "Sanjibaliya (kalo)", "Dubai": "Dubai", "Africa": "Afiriki",
+    "Pluie / Rain (days)": "Sanji (tile)", "SPI (mois / months)": "Sanjibaliya (kalo)", "Dubai": "Dubai", "Africa": "Afiriki", "Full-Stack Developer Intern": "Full-stack developpeur stagiyɛri", "Partenaire": "Jɛɲɔgɔn", "Ministère": "Minisiri", "Capteurs": "Capteurw", "Modèles IA": "IA modɛliw",
   },
 };
 
