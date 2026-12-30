@@ -28,25 +28,47 @@
   ],
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/",
       "has": [
         {
           "type": "host",
           "value": "gninediarra.vercel.app"
         }
       ],
-      "destination": "https://gninediarra.dev/:path*",
+      "destination": "https://gninediarra.dev/",
       "permanent": true
     },
     {
-      "source": "/:path*",
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "gninediarra.vercel.app"
+        }
+      ],
+      "destination": "https://gninediarra.dev/$1",
+      "permanent": true
+    },
+    {
+      "source": "/",
       "has": [
         {
           "type": "host",
           "value": "www.gninediarra.dev"
         }
       ],
-      "destination": "https://gninediarra.dev/:path*",
+      "destination": "https://gninediarra.dev/",
+      "permanent": true
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.gninediarra.dev"
+        }
+      ],
+      "destination": "https://gninediarra.dev/$1",
       "permanent": true
     }
   ]
