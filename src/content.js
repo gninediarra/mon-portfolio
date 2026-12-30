@@ -1,4 +1,4 @@
-/* Texts added to the base translations in App.jsx. Bambara falls back to French. */
+/* Texts added to the base translations in App.jsx. */
 
 export const CATEGORIES = {
   sysgedoc: ["agents", "data", "web"], trafiq: ["vision", "agents"], koriaGroup: ["web"], startwise: ["agents"],
@@ -113,4 +113,43 @@ const ar = {
   terms: en.terms,
 };
 
-export const CONTENT = { en, fr, ar, bm: fr };
+const bm = {
+  available: "Ne labɛnnen don stage kama (PFE)",
+  openBadge: "Stage kama labɛnnen",
+  stats: ["Baaraw", "Stagew", "Saraw"],
+  featured: "Baara kunba",
+  filters: { all: "Bɛɛ", agents: "Agentw & RAG", vision: "Ja sɛgɛsɛgɛli", data: "Data & kɔnɔnafili", iot: "IoT", web: "Web & lojisiyɛli" },
+  visit: "Siti lajɛ",
+  close: "A datugu",
+  cv: "N ka CV jigin",
+  cvFile: "/CV_Gnine_Diarra_FR.pdf",
+  theme: "Kulɛri yɛlɛma",
+  expLabel: "— N ka taama",
+  expTitle: ["Baara dɔnniya", "& saraw."],
+  awardsTitle: "Saraw ni bonyaw",
+  experience: [
+    { d: "Zuwɛn – zuluye 2026", o: "Praxis Systems", p: "Dubai", r: "IA injeniyɛri stagiyɛri", t: "TRAFIQ: sira kan kasaaraw dɔnni ni YOLO, vision LLM, LangGraph agent ani IA min latigɛw bɛ se ka faamu ye." },
+    { d: "Kabini zanwuye 2026", o: "KORIA GROUP", p: "Tunis", r: "Sigibaga ani fɛɛrɛ ɲɛmɔgɔ", t: "IA ladili startup n'a ka platform (Next.js, Django REST, PostgreSQL)." },
+    { d: "Zuwɛn – uti 2025", o: "SIKANET, Mali-Météo fɛ", p: "Bamako", r: "IA ni IoT stagiyɛri", t: "TerraMorph: sɛnɛ drone ESP32, capteurw ani jiriw banaw dɔnni." },
+    { d: "Uti – sɛtanburu 2024", o: "LogoneDigital", p: "", r: "Full-stack developpeur stagiyɛri", t: "LearnRoom: ɛkizamɛnw marali platform (Django, REST API)." },
+    { d: "Zuluye – uti 2023", o: "EABTP", p: "Bamako", r: "Porojɛ ɲɛminɛni stagiyɛri", t: "" },
+  ],
+  awards: [
+    { y: "2026", t: "Sara 3nan", d: "Smart & Green Campus, ESPRIT" },
+    { y: "2025", t: "Sara fɔlɔ", d: "Clean & Green hackathon" },
+    { y: "2025", t: "Kuma jirali ɲuman bɛɛ la", d: "EBC'2025 diɲɛ lajɛba, Hammamet" },
+  ],
+  terms: {
+    ...fr.terms,
+    "Deployed": "A sigilen don", "Internship": "Stage", "Online": "Internet kan", "Academic": "Kalan baara", "Completed": "A banna",
+    "3rd Prize": "Sara 3nan", "1st Prize": "Sara fɔlɔ",
+    "AI & Full-Stack Engineer": "IA & full-stack injeniyɛri", "AI Engineering Intern": "IA injeniyɛri stagiyɛri",
+    "Founder & Technical Lead": "Sigibaga & fɛɛrɛ ɲɛmɔgɔ", "AI Engineer": "IA injeniyɛri", "AI Engineer (team)": "IA injeniyɛri (jɛkulu)",
+    "AI & IoT Engineer (team)": "IA & IoT injeniyɛri (jɛkulu)", "AI & IoT Engineer": "IA & IoT injeniyɛri",
+    "AI & Web Developer": "IA & web developpeur", "Full-Stack Developer": "Full-stack developpeur", "Software Developer": "Lojisiyɛli developpeur",
+    "Depuis / Since": "Kabini", "Prix / Prize": "Sara", "Rôles / Roles": "Jɔyɔrɔw", "Stage / Internship": "Stage",
+    "Pluie / Rain (days)": "Sanji (tile)", "SPI (mois / months)": "Sanjibaliya (kalo)", "Dubai": "Dubai", "Africa": "Afiriki",
+  },
+};
+
+export const CONTENT = { en, fr, ar, bm };

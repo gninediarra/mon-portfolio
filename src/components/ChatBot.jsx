@@ -40,7 +40,17 @@ const TEXTS = {
     suggestions: ['لماذا نوظفها؟', 'ما هي خبرتها مع وكلاء الذكاء الاصطناعي؟', 'قارن بين SYSGEDOC وTRAFIQ'],
   },
 };
-TEXTS.bm = { ...TEXTS.fr, title: 'Gniné ka IA Ladon' };
+TEXTS.bm = {
+  ...TEXTS.fr,
+  title: 'Gniné ka IA dɛmɛbaga',
+  placeholder: 'Ɲininkali kɛ a ka baaraw walima a ka taama kan…',
+  send: 'A ci', clear: 'Kuma bɛɛ jɔsi', open: 'Dɛmɛbaga da wuli', close: 'Dɛmɛbaga datugu',
+  typing: 'Ne bɛ miiri…',
+  waking: 'Dɛmɛbaga bɛ wuli, o bɛ se ka miniti kelen ta…',
+  error: 'Dɛmɛbaga tɛ sɔrɔ sisan. I bɛ se ka sɛbɛn ci Gniné ma: manediarra100@gmail.com.',
+  limited: 'Ɲininkali ka ca kojugu. A segin miniti kelen kɔfɛ.',
+  welcome: "I ni ce! Ne ye Gniné ka IA dɛmɛbaga ye. Ɲininkali kɛ a ka baaraw, a ka dɔnniyaw walima a ka taama kan. Tubabukan walima angilɛkan na, ne bɛ jaabi di ka ɲɛ kosɛbɛ.",
+};
 
 const newId = () => crypto.randomUUID();
 
