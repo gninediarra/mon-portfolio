@@ -465,23 +465,6 @@ const PRJ = [
     highlights: ["Prix de la meilleure communication orale, EBC'2025", "Stage chez SIKANET, avec Mali-Météo", "Capteurs de sol NPK, pH et GPS", "Détection des maladies des plantes (EfficientNet)", "Capture à bord, analyse IA au sol"],
   },
   {
-    id: "learnRoom",
-    tp: "tm2",
-    lb: "Web Platform",
-    nm: "LearnRoom — Plateforme d'archivage d'examens",
-    dc: "Plateforme d'archivage d'examens conçue et déployée pendant mon stage full-stack chez LogoneDigital (Django, API REST).",
-    desc_long: "LearnRoom rassemble les sujets d'examens des années passées en un seul endroit, pour que les étudiants les retrouvent et les consultent facilement.\n\nPendant mon stage chez LogoneDigital, j'ai conçu et déployé l'application de bout en bout : back-end Django et API REST.",
-    tg: ["Django", "REST API", "Python", "Full-Stack"],
-    year: "2024",
-    role: "Full-Stack Developer Intern",
-    status: "Internship",
-    metrics: [{ k: "Stage / Internship", v: "LogoneDigital" }, { k: "Framework", v: "Django" }, { k: "API", v: "REST" }, { k: "Type", v: "Full-stack" }],
-    demo: "https://youtu.be/yjQvRkCK-QY",
-    color: "#a78bfa",
-    emoji: "📚",
-    highlights: ["Stage full-stack chez LogoneDigital", "Back-end Django et API REST", "Conçue et déployée de bout en bout"],
-  },
-  {
     id: "smartRecruitment",
     tp: "tm2", // Style existant (violet comme MLOps)
     lb: "Recruitment AI",
@@ -705,6 +688,23 @@ const PRJ = [
       "Export Google Calendar (ICS)",
       "Double interface Admin/Client"
     ],
+  },
+  {
+    id: "learnRoom",
+    tp: "tm2",
+    lb: "Web Platform",
+    nm: "LearnRoom — Plateforme d'archivage d'examens",
+    dc: "Plateforme d'archivage d'examens conçue et déployée pendant mon stage full-stack chez LogoneDigital (Django, API REST).",
+    desc_long: "LearnRoom rassemble les sujets d'examens des années passées en un seul endroit, pour que les étudiants les retrouvent et les consultent facilement.\n\nPendant mon stage chez LogoneDigital, j'ai conçu et déployé l'application de bout en bout : back-end Django et API REST.",
+    tg: ["Django", "REST API", "Python", "Full-Stack"],
+    year: "2024",
+    role: "Full-Stack Developer Intern",
+    status: "Internship",
+    metrics: [{ k: "Stage / Internship", v: "LogoneDigital" }, { k: "Framework", v: "Django" }, { k: "API", v: "REST" }, { k: "Type", v: "Full-stack" }],
+    demo: "https://youtu.be/yjQvRkCK-QY",
+    color: "#a78bfa",
+    emoji: "📚",
+    highlights: ["Stage full-stack chez LogoneDigital", "Back-end Django et API REST", "Conçue et déployée de bout en bout"],
   }
 ];
 
