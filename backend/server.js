@@ -13,7 +13,7 @@ const MODEL = process.env.GROQ_MODEL || 'openai/gpt-oss-120b';
 // Used with a shorter context when the main model is over its quota or unavailable.
 const FALLBACK_MODEL = process.env.GROQ_FALLBACK_MODEL || 'openai/gpt-oss-20b';
 const ALLOWED_ORIGINS = (process.env.ALLOWED_ORIGINS
-  || 'https://gninediarra.vercel.app,http://localhost:5173,http://localhost:4173')
+  || 'https://gninediarra.dev,https://www.gninediarra.dev,https://gninediarra.vercel.app,http://localhost:5173,http://localhost:4173')
   .split(',').map(o => o.trim()).filter(Boolean);
 
 const MAX_MESSAGE_LENGTH = 500;
