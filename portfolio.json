@@ -2,7 +2,7 @@
   "sections": [
     {
       "title": "Profile",
-      "content": "Gniné Diarra is a final-year AI engineering student at ESPRIT (Tunis, Tunisia), from Mali. She builds end-to-end intelligent systems: computer vision, NLP, LLM agents, time series and connected devices. She has completed four internships, including one in Dubai conducted in English. She is looking for an end-of-studies or research internship of up to 6 months in applied AI. Contact: manediarra100@gmail.com, linkedin.com/in/gnine-diarra, github.com/gninediarra.",
+      "content": "Gniné Diarra is a final-year AI engineering student at ESPRIT (Tunis, Tunisia), from Mali. She builds end-to-end intelligent systems: computer vision, NLP, LLM agents, time series and connected devices. She has completed four internships, including one in Dubai conducted in English. She is looking for an end-of-studies or research internship of up to 6 months in applied AI. Contact: manediarra100@gmail.com, linkedin.com/in/gnine-diarra, github.com/gninediarra, portfolio gninediarra.dev.",
       "keywords": [
         "profile",
         "profil",
@@ -17,7 +17,7 @@
     },
     {
       "title": "List of projects",
-      "content": "Her main project is SYSGEDOC. All projects: SYSGEDOC (AI platform deployed for Mali-Météo); TRAFIQ (traffic monitoring, Praxis Systems, Dubai); KORIA GROUP (her AI consulting startup); StartWise (multi-agent startup advisor); GabèsEye (pollution drone, H12 hackathon); Smart & Green Campus (3rd prize); Clean & Green (1st prize); Santé Connect (post-hospital monitoring); Agricultural drone / TerraMorph; Smart Recruitlent (AI hiring); Aspire (health inspections ML); Healthy Living (hospital platform); AdventureHub (social travel platform); Beauty Center Management System (C++/Qt).",
+      "content": "Her main project is SYSGEDOC. All projects: SYSGEDOC (AI platform deployed for Mali-Météo); TRAFIQ (traffic monitoring, Praxis Systems, Dubai); KORIA GROUP (her AI consulting startup); StartWise (multi-agent startup advisor); GabèsEye (pollution drone, H12 hackathon); Smart & Green Campus (3rd prize); Clean & Green (1st prize); Santé Connect (post-hospital monitoring); TerraMorph (agricultural drone, SIKANET with Mali-Météo); LearnRoom (exam archive platform, LogoneDigital); Smart Recruitment (AI hiring); Aspire (health inspections ML); Healthy Living (hospital platform); AdventureHub (social travel platform); Beauty Center Management System (C++/Qt).",
       "keywords": [
         "projects",
         "projets"
@@ -250,22 +250,46 @@
       ]
     },
     {
-      "title": "Agricultural Monitoring Drone",
-      "content": "Intelligent drone system for agricultural and environmental monitoring with edge AI. Key features: ESP32-CAM high-resolution aerial image capture; YOLOv5 for crop detection and hydric stress identification; Real-time processing with edge computing; Integration with Meteorological Service. Role: AI & IoT Engineer. Year: 2025. Status: Prototype. Technologies: ESP32-CAM, YOLOv5, OpenCV, Python, IoT.",
+      "title": "TerraMorph — Smart Agricultural Drone",
+      "content": "Internship project at SIKANET (Bamako), carried out with Mali-Météo, June to August 2025: an ESP32 agricultural drone to monitor crops from the air and from the ground. Soil measurements with NPK and pH sensors, located by GPS; aerial images with an ESP32-CAM; plant disease detection with EfficientNet; object detection with YOLOv5 and image processing with OpenCV. Architecture: the ESP32-CAM and sensors send data over WiFi/RF to a ground computer that runs the AI models, because the ESP32 cannot run heavy deep learning models. Role: AI & IoT Intern. Year: 2025. Status: Internship prototype. A demo video is on the portfolio.",
       "keywords": [
         "TerraMorph",
+        "drone",
         "agriculture",
+        "agricole",
         "SIKANET",
         "Mali-Météo",
+        "ESP32",
         "ESP32-CAM",
+        "NPK",
+        "pH",
+        "GPS",
+        "EfficientNet",
         "YOLOv5",
         "OpenCV",
-        "Python",
+        "plant disease",
+        "maladies des plantes",
         "IoT"
       ]
     },
     {
-      "title": "Smart Recruitlent — Intelligent Hiring System",
+      "title": "LearnRoom — Exam Archive Platform",
+      "content": "Exam archive platform designed and deployed by Gniné during her full-stack developer internship at LogoneDigital (August to September 2024). LearnRoom gathers past exam papers in one place so that students can find and consult them easily. Built with a Django back end and a REST API, from design to deployment. Role: Full-Stack Developer Intern. Year: 2024. Status: Internship.",
+      "keywords": [
+        "learnroom",
+        "exam",
+        "examens",
+        "archive",
+        "archivage",
+        "LogoneDigital",
+        "Django",
+        "REST API",
+        "full-stack",
+        "stage"
+      ]
+    },
+    {
+      "title": "Smart Recruitment — Intelligent Hiring System",
       "content": "Complete recruitment platform with multimodal AI for automated candidate evaluation. Key features: AI chatbot with semantic embeddings; 5,554 CVs processed (3,258 PDF + 2,296 DOCX); Semantic matching with BGE-M3; Automatic shortlisting with LLaMA 3.1; Virtual interview analysis (voice + vision). Role: AI Engineer. Year: 2025. Status: Completed. Technologies: LLaMA 3, BGE-M3, YOLOv8, Whisper, VGG19, CrewAI.",
       "keywords": [
         "recrutement",
@@ -321,7 +345,7 @@
     },
     {
       "title": "Beauty Center Management System",
-      "content": "Professional desktop application (15,000+ lines in C++/Qt) for beauty salon management. Key features: Client management with validation and photos; Dynamic employee scheduling; Service catalog and pricing; Interactive appointment calendar; Inventory management; Loyalty system (Bronze/Silver/Gold); Real-time dashboards. Role: Software Developer. Year: 2023. Status: Completed. Technologies: C++17, Qt 5.9, SQLite, MVC Architecture.",
+      "content": "Professional desktop application in C++/Qt for beauty salon management. Key features: Client management with validation and photos; Dynamic employee scheduling; Service catalog and pricing; Interactive appointment calendar; Inventory management; Loyalty system (Bronze/Silver/Gold); Real-time dashboards. Role: Software Developer. Year: 2023. Status: Completed. Technologies: C++17, Qt 5.9, SQLite, MVC Architecture.",
       "keywords": [
         "desktop",
         "salon",
